@@ -9,4 +9,4 @@ R * C * (dV_c / dt) + V_c(t) = V_s
 - C: Capacitance (F, farads)
 - t: Time (s, seconds)
 - Initial condition: V_c(0) = 0 V
-- # Numerical Problem: RC Charging
+
