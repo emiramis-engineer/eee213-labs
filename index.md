@@ -2,15 +2,15 @@
 
 **Author:** Emir Günenç  
 **Department:** Electrical and Electronics Engineering, İzmir Kâtip Çelebi University  
-**Navigation:** [Home](index.md) | [Numerical Problem](numerical.md) | [ML Model](model.md) | [Code & Reproducibility](code.md)
+**Navigation:** [Home](index.md) | [Numerical Problem](numerical.md) | [ML Model](model.md) | [Presentation](presentation.md) | [Code & Reproducibility](code.md)
 
 ---
 
 ## Abstract 1 — Numerical Problem (RC Circuit Charging)
-* **Problem:** Predicting the transient capacitor voltage $v_C(t)$ of a series RC circuit under a step input requires solving a first-order ordinary differential equation.
+* **Problem:** Predicting the transient capacitor voltage v_C(t) of a series RC circuit under a step input requires solving a first-order ordinary differential equation.
 * **Method:** Explicit Euler and 4th-order Runge-Kutta (RK4) solvers were implemented in `numerical.py` and verified against the exact analytical solution across multiple step sizes.
 * **Result:** RK4 agrees with the analytical solution to high precision and exhibits fourth-order convergence, while Euler exhibits first-order error scaling as step size decreases.
-* **Limitation:** The model assumes ideal, linear, time-invariant $R$ and $C$ components and does not account for parasitic inductance or temperature-dependent component drift.
+* **Limitation:** The model assumes ideal, linear, time-invariant R and C components and does not account for parasitic inductance or temperature-dependent component drift.
 
 ## Abstract 2 — Machine Learning Model (Building Heating Load)
 * **Problem:** Estimating the heating load (`Heating_Load`, kWh/m²) of residential buildings from architectural parameters is a non-linear regression problem.
